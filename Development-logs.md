@@ -15,3 +15,18 @@ Here are my notes on this project, including questions, thoughts, choices, miles
 	- OAuth authentication
 	- SEO optimization meta tags
 	- API routes (to contact the server API)
+- ❔ React Server Components vs Client Components
+	- Client components are intended for browser interactivity (events, state changes) while Server components work better for backend access and data fetching
+		- Fetch request are deduplicated and shared between Server components
+	- Client components should be as low in the tree as possible (e.g. a component instead of an entire layout)
+		- Context should be used as a Client component provider, also as deeply as possible
+	- Server-only code should be kept outside of Client components
+	- Server components should be passed to Client components as props instead of importing (usually `children`)
+	- Props passed from Server to Client components need to be serializable and cannot be passed directly
+- ❔ Pages, Layouts, Templates in Next.js
+	- Page - route leaf, unique UI, can fetch data
+	- Layout - shared between multiple pages, wraps them, preserves state, does not re-render, can be nested
+		- Root layout is shared across all pages
+		- Each route segment can have its own layout
+		- It's impossible to pass data between a layout and its children
+	- Templates - similar to layouts but create new instances of children, does not persist state
