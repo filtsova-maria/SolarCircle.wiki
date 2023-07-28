@@ -31,3 +31,4 @@ Here are my notes on this project, including questions, thoughts, choices, miles
 		- It's impossible to pass data between a layout and its children
 	- Templates - similar to layouts but create new instances of children, does not persist state
 - ✏ Learned and applied font optimization in Next.js
+- ✏ Implemented Login page layout, unified styling conventions
