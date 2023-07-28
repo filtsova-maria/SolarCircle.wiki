@@ -30,3 +30,4 @@ Here are my notes on this project, including questions, thoughts, choices, miles
 		- Each route segment can have its own layout
 		- It's impossible to pass data between a layout and its children
 	- Templates - similar to layouts but create new instances of children, does not persist state
+- ✏ Learned and applied font optimization in Next.js
