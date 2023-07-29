@@ -33,3 +33,4 @@ Here are my notes on this project, including questions, thoughts, choices, miles
 - ✏ Learned and applied font optimization in Next.js
 - ✏ Implemented Login page layout, unified styling conventions
 - ✏ Decided to swap home and user buttons in header to follow common conventions
+- ✏ Configured Storybook to work with Tailwind CSS
